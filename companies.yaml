@@ -1,0 +1,47 @@
+# Companies to watch. Every entry needs: company, ats, id.
+#   greenhouse: id = board token   (boards.greenhouse.io/<id>)
+#   lever:      id = site name     (jobs.lever.co/<id>)
+#   ashby:      id = board name    (jobs.ashbyhq.com/<id>)
+#   workday:    id = tenant, plus wd (e.g. wd5) and site (e.g. External)
+#   custom:     id = slug, plus url and selectors (Playwright fallback)
+# Find the values for a new company with:  uv run python scripts/detect_ats.py <careers-url>
+
+companies:
+  # --- Greenhouse ---
+  - {company: Stripe, ats: greenhouse, id: stripe}
+  - {company: Airbnb, ats: greenhouse, id: airbnb}
+  - {company: Databricks, ats: greenhouse, id: databricks}
+  - {company: Figma, ats: greenhouse, id: figma}
+  - {company: Discord, ats: greenhouse, id: discord}
+  - {company: Robinhood, ats: greenhouse, id: robinhood}
+  - {company: Anthropic, ats: greenhouse, id: anthropic}
+  - {company: Cloudflare, ats: greenhouse, id: cloudflare}
+  - {company: Datadog, ats: greenhouse, id: datadog}
+
+  # --- Lever ---
+  - {company: Palantir, ats: lever, id: palantir}
+  - {company: Zoox, ats: lever, id: zoox}
+  - {company: Match Group, ats: lever, id: matchgroup}
+
+  # --- Ashby ---
+  - {company: OpenAI, ats: ashby, id: openai}
+  - {company: Notion, ats: ashby, id: notion}
+  - {company: Ramp, ats: ashby, id: ramp}
+  - {company: Linear, ats: ashby, id: linear}
+  - {company: Cohere, ats: ashby, id: cohere}
+
+  # --- Workday ---
+  - {company: NVIDIA, ats: workday, id: nvidia, wd: wd5, site: NVIDIAExternalCareerSite}
+  - {company: Salesforce, ats: workday, id: salesforce, wd: wd12, site: External_Career_Site}
+  - {company: Adobe, ats: workday, id: adobe, wd: wd5, site: external_experienced}
+
+  # --- Custom career page (Playwright fallback) — example, disabled ---
+  # - company: Example Co
+  #   ats: custom
+  #   id: exampleco
+  #   url: https://example.com/careers
+  #   selectors:
+  #     job: "li.job-listing"         # one element per job
+  #     title: "a.job-title"          # inside job element
+  #     link: "a.job-title"           # element with href
+  #     location: ".job-location"     # optional

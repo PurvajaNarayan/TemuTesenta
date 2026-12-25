@@ -1,0 +1,33 @@
+{
+ "total": 3,
+ "jobPostings": [
+  {
+   "title": "Sr. Software Development Engineer",
+   "externalPath": "/job/San-Jose/Sr-Software-Development-Engineer_R173872",
+   "locationsText": "San Jose",
+   "postedOn": "Posted Yesterday",
+   "bulletFields": [
+    "R173872"
+   ]
+  },
+  {
+   "title": "Senior Software Development Engineer",
+   "externalPath": "/job/San-Francisco/Senior-Software-Development-Engineer_R171470",
+   "locationsText": "San Francisco",
+   "postedOn": "Posted Yesterday",
+   "bulletFields": [
+    "R171470"
+   ]
+  },
+  {
+   "title": "Payroll Analyst",
+   "externalPath": "/job/Dublin/Payroll-Analyst_R173879",
+   "locationsText": "Dublin",
+   "postedOn": "Posted 5 Days Ago",
+   "bulletFields": [
+    "R173879"
+   ]
+  }
+ ],
+ "userAuthenticated": false
+}

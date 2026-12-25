@@ -1,0 +1,20 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: temutesenta-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-temu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-temu}
+      POSTGRES_DB: ${POSTGRES_DB:-temutesenta}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-temu}"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:

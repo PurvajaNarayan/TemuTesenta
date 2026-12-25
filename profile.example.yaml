@@ -1,0 +1,20 @@
+# Copy to profile.yaml and edit. Changes apply on the next discovery run.
+
+# Job titles you want. A job matches if its title contains all the words of one entry,
+# in any order. "Software Engineer" matches "Senior Software Engineer, Backend".
+# Synonyms are handled: ML = Machine Learning, AI = Artificial Intelligence, SWE/SDE = Software Engineer.
+titles:
+  - Software Engineer
+  - Backend Engineer
+  - ML Engineer
+  - AI Engineer
+  - Data Engineer
+
+# Optional filters (delete any you don't need)
+exclude_titles: [intern, manager, director, staff, principal]
+locations: [United States]      # "United States"/USA/US also matches "Austin, TX", "Seattle", etc.
+                                # other entries match as text, e.g. [Boston, New York]; empty = anywhere
+remote_ok: true                 # allow jobs that just say "Remote" with no country
+                                # (remote jobs in other countries are still filtered out)
+remote_only: false
+dealbreakers: [security clearance]
